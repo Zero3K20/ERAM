@@ -87,8 +87,7 @@ typedef VOID (*ERAM_UNMAP)(PVOID);
 #define VHD_EPOCH_FILETIME_OFFSET	(125911584000000000LL)
 
 /* VHD fixed-disk footer layout (512 bytes; all multi-byte fields big-endian).
-   Written at the end of every backup file so the image can be mounted
-   directly as a .vhd by Windows Disk Management or Hyper-V.
+   Written at the end of every backup file, after the unpartitioned volume.
    The struct is packed because the whole header is compiled under the
    file-level #pragma pack(1) that precedes all struct definitions here. */
 typedef struct {

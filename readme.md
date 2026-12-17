@@ -14,6 +14,8 @@ ERAM v2.30 is an Opensource RAM Disk made by Hideaki Okubo (okubo at msh.biglobe
 
 After installing, the RAM Disk will be available as drive **R:** with a default size of **4 GB**, which can be changed by running the ERAM Control Panel applet (press <kbd>Win</kbd> + <kbd>R</kbd> and type `eram.cpl`).
 
+Backup VHDs contain an unpartitioned FAT volume. They can be restored by ERAM, but software that requires a partition table may not mount them directly.
+
 ## Uninstall Instructions
 
 1. Right-click `uninstall.bat` and select **Run as administrator**.
